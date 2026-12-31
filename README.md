@@ -6,7 +6,7 @@ Focus Desk puts a focus timer, a weekly plan, a task board, reflections, and qui
 
 **Latest release:** v1.0.0 &nbsp;·&nbsp; Windows 11 (24H2 or later) &nbsp;·&nbsp; Intel, AMD, and ARM &nbsp;→&nbsp; [Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MT2W4LN4SBH)
 
-**On a Mac?** Get [Focus Desk Swift for macOS](https://github.com/LujiaChen/Focus-Desk-Releases). The two apps have their own version numbers.
+**On a Mac?** Get [Focus Desk Swift for macOS](https://github.com/LujiaChen/Focus-Desk-Mac-Releases). The two apps have their own version numbers.
 
 This repository holds the release notes and the place to report problems. Focus Desk is not open source.
 
